@@ -16,7 +16,8 @@ DEBUG = True
 
 ALLOWED_HOSTS = [
     "tourify-zkwo.onrender.com",
-    'localhost'
+    'localhost',
+    'tourify-o056.onrender.com'
 ]
 
 import os
