@@ -8,9 +8,58 @@
 	<title>tourify</title>
 	<script type="module" crossorigin src="/static/assets/index-u5VDXy_b.js"></script>
 	<link rel="stylesheet" crossorigin href="/static/assets/index-gioK844X.css">
+
+	<style>
+		table {
+			border-collapse: collapse;
+			width: calc(100% - 2rem);
+			border: 2px solid #333;
+			margin: 1rem;
+			/* outer border */
+		}
+
+		th,
+		td {
+			border: 1px solid #999;
+			/* lines between rows and columns */
+			padding: 8px 12px;
+			text-align: left;
+		}
+
+		th {
+			background: #f4f4f4;
+			border-bottom: 2px solid #333;
+			/* heavier line under the header */
+		}
+	</style>
 </head>
 
-<body id="root" class="min-h-screen">
+<body class="min-h-screen">
+	<h1 style="text-align: center; font-size: x-large; margin-top: 2rem;">Welcome to Tourify API</h1>
+
+
+	<table>
+		<thead>
+			<tr>
+				<th>API Route</th>
+				<th>Action</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>/api/users/</td>
+				<td>List users</td>
+			</tr>
+			<tr>
+				<td>/api/users/&lt;id&gt;/</td>
+				<td>Retrieve a user</td>
+			</tr>
+			<tr>
+				<td>/api/login/</td>
+				<td>Authenticate</td>
+			</tr>
+		</tbody>
+	</table>
 </body>
 
 </html>
