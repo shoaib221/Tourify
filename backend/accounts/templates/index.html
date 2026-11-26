@@ -13,53 +13,161 @@
 		table {
 			border-collapse: collapse;
 			width: calc(100% - 2rem);
-			border: 2px solid #333;
-			margin: 1rem;
+			border: 2px solid;
+			padding: 1rem;
 			/* outer border */
 		}
 
 		th,
 		td {
-			border: 1px solid #999;
+			border: 1px solid;
 			/* lines between rows and columns */
 			padding: 8px 12px;
 			text-align: left;
 		}
 
 		th {
-			background: #f4f4f4;
-			border-bottom: 2px solid #333;
+			
+			border-bottom: 2px solid;
 			/* heavier line under the header */
 		}
 	</style>
 </head>
 
-<body class="min-h-screen">
-	<h1 style="text-align: center; font-size: x-large; margin-top: 2rem;">Welcome to Tourify API</h1>
+<body  style="color: white; background-color: rgb(7, 0, 54);" >
 
+	<div style="height: 1rem;" ></div>
+	<h1 style="text-align: center; font-size: 2rem;">Welcome to Tourify Backend API</h1>
 
+	<div style="height: 1rem;" ></div>
 	<table>
-		<thead>
+		<thead style="font: bold; font-size: 1.5rem;" >
 			<tr>
 				<th>API Route</th>
 				<th>Action</th>
 			</tr>
 		</thead>
 		<tbody>
+
 			<tr>
-				<td>/api/users/</td>
-				<td>List users</td>
+				<td>
+					<a href="/admin/">GET /admin/</a>
+				</td>
+				<td>Django Admin Panel</td>
+			</tr>
+
+			<tr>
+				<td>
+					<a href="/api/accounts/test/">/api/accounts/test/</a>
+				</td>
+				<td>Test API</td>
 			</tr>
 			<tr>
-				<td>/api/users/&lt;id&gt;/</td>
-				<td>Retrieve a user</td>
+				<td>/api/accounts/register/</td>
+				<td>Register a user</td>
 			</tr>
+
 			<tr>
-				<td>/api/login/</td>
-				<td>Authenticate</td>
+				<td>/api/accounts/login/</td>
+				<td>Log in</td>
 			</tr>
+
+			<tr>
+				<td>/api/accounts/my-profile/</td>
+				<td>User profile</td>
+			</tr>
+
+			<tr>
+				<td>/api/accounts/token-refresh/</td>
+				<td>User authentication refresh</td>
+			</tr>
+
+			<tr>
+				<td>/api/accounts/google-login/</td>
+				<td>Google Login</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/my-house/</td>
+				<td>My house</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/add-house/</td>
+				<td>Add new house</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/house/house_id/</td>
+				<td>House detail</td>
+			</tr>
+
+
+			<tr>
+				<td>/api/residence/add-room/house/house_id/</td>
+				<td>Add room to a house</td>
+			</tr>
+
+
+			<tr>
+				<td>/api/residence/room/room_id/</td>
+				<td>Room Detail</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/create_unavail/room/room_id/</td>
+				<td>Create Unavailability</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/del_unavail/room_id/</td>
+				<td>Delete Unavailability</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/search-vacancy/</td>
+				<td>Search vacancy</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/my-cart/</td>
+				<td>Users cart</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/add-to-cart/</td>
+				<td>Add To Cart</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/book/</td>
+				<td>Book</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/bookings/house/house_id/</td>
+				<td>Bookings of given house</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/bookings/room/room_id/</td>
+				<td>Bookings of given room</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/my-bookings/</td>
+				<td>Users bookings</td>
+			</tr>
+
+			<tr>
+				<td>/api/residence/booking-detail/booking_id/</td>
+				<td>detail of a given booking</td>
+			</tr>
+
 		</tbody>
 	</table>
 </body>
+
+<div style="height: 4rem;"></div>
 
 </html>
