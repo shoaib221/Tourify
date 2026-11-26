@@ -8,6 +8,7 @@ backend/venv/
 backend/.venv/
 backend/env/
 backend/ENV/
+backend/tourifyvenv/
 
 # Python cache
 backend/**/__pycache__/
